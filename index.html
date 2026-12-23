@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D'Perpus - Perpustakaan Kampus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>▣ D'Perpus</h2>
+        <button id="toggle">☰</button>
+        <div class="menu" id="menu">
+            <a href="#katalog">Katalog</a>
+            <a href="#jadwal">Jadwal</a>
+            <a href="#kontak" class="hubungi">Hubungi →</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-text">
+            <small>SELAMAT DATANG DI,</small>
+            <h1>PERPUSTAKAAN</h1>
+            <p>Temukan buku dan sumber digital yang mendukung perkuliahan.</p>
+            <small>• Layanan / Koleksi / Digital</small>
+        </div>
+
+        <div class="hero-images">
+            <div class="image-box">
+                <img src="images/gedungkampus.jpg" alt="Gedung kampus">
+                <small>● Gedung kampus</small>
+            </div>
+            <div class="image-box">
+                <img src="images/ruang-baca.jpg" alt="Ruang baca">
+                <small>● Ruang baca</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- KATALOG -->
+    <section id="katalog">
+        <div class="heading">
+            <h2>Jelajahi</h2>
+            <input id="search" placeholder="⌕ Cari layanan atau koleksi...">
+        </div>
+
+        <div class="filters">
+            <button class="active" data-filter="Semua">Semua</button>
+            <button data-filter="Layanan">Layanan</button>
+            <button data-filter="Koleksi">Koleksi</button>
+            <button data-filter="Digital">Digital</button>
+        </div>
+
+        <div class="cards">
+            <article class="card" data-category="Layanan">
+                <small>▣ Layanan</small>
+                <h3>Peminjaman buku</h3>
+                <p>Lihat panduan peminjaman dan pengembalian koleksi.</p>
+            </article>
+
+            <article class="card" data-category="Koleksi">
+                <small>⌘ Koleksi</small>
+                <h3>Buku teknologi web</h3>
+                <p>Temukan referensi HTML, CSS, JavaScript, dan perancangan web.</p>
+            </article>
+
+            <article class="card" data-category="Digital">
+                <small>◉ Digital</small>
+                <h3>Referensi digital</h3>
+                <p>Dapatkan informasi akses e-book dan jurnal.</p>
+            </article>
+        </div>
+        <p id="empty" hidden>Data tidak ditemukan.</p>
+    </section>
+
+    <!-- JADWAL DAN FORM -->
+    <section class="content">
+        <div class="panel" id="jadwal">
+            <h2>◷ Jadwal layanan</h2>
+            <table>
+                <tr><th>Layanan</th><th>Hari</th><th>Jam</th></tr>
+                <tr><td>Peminjaman buku</td><td>Senin–Jumat</td><td>08.00–16.00</td></tr>
+                <tr><td>Pengembalian</td><td>Senin–Jumat</td><td>08.00–16.00</td></tr>
+                <tr><td>Konsultasi referensi</td><td>Rabu–Jumat</td><td>10.00–14.00</td></tr>
+            </table>
+            <small>Jam layanan menggunakan waktu setempat.</small>
+        </div>
+
+        <div class="panel" id="kontak">
+            <h2>Kirim pertanyaan</h2>
+            <p>Butuh bantuan? Tanyakan kepada tim perpustakaan.</p>
+
+            <form id="form">
+                <div class="form-row">
+                    <label>Nama
+                        <input id="nama" placeholder="Nama lengkap" required>
+                    </label>
+                    <label>Email
+                        <input id="email" type="email" placeholder="nama@kampus.ac.id" required>
+                    </label>
+                </div>
+
+                <label>Topik
+                    <select id="topik" required>
+                        <option value="">Pilih topik</option>
+                        <option>Peminjaman buku</option>
+                        <option>Rekomendasi buku</option>
+                        <option>Akses digital</option>
+                    </select>
+                </label>
+
+                <label>Pesan
+                    <textarea id="pesan" placeholder="Tulis pertanyaan Anda..." required></textarea>
+                </label>
+
+                <button type="submit">Kirim pertanyaan →</button>
+                <p id="hasil"></p>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <b>D'Perpus</b>
+    <span>Data simulasi untuk keperluan praktikum.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
